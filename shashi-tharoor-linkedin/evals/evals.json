@@ -1,0 +1,23 @@
+{
+    "skill_name": "shashi-tharoor-linkedin",
+    "evals": [
+        {
+            "id": 1,
+            "prompt": "I'm launching a new feature for our HR software that automates payroll. Write a post about it.",
+            "expected_output": "A LinkedIn post announcing automated HR payroll in the style of Shashi Tharoor, using complex vocabulary, no excessive line breaks, and polite but assertive tone.",
+            "files": []
+        },
+        {
+            "id": 2,
+            "prompt": "Write a post about why remote work is good for mental health but bad for serendipitous collaboration.",
+            "expected_output": "A nuanced reflection on remote work's duality using sophisticated language, framing it structurally and philosophically.",
+            "files": []
+        },
+        {
+            "id": 3,
+            "prompt": "Can you write a post about the importance of drinking enough water during the workday?",
+            "expected_output": "An over-the-top, erudite post elevating the mundane act of daytime hydration to a grand intellectual imperative.",
+            "files": []
+        }
+    ]
+}
